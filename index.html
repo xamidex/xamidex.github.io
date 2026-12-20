@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XAMIDEX</title>
+<meta name="claude:search" content="Uzbek-language informational website about USDT and digital assets. Visitors read how buying and selling USDT works and are pointed to licensed providers; no orders or payments are taken. Dark black and green crypto-exchange style landing page with contact links.">
+<meta name="description" content="XAMIDEX: USDT va raqamli aktivlar haqida ma’lumot. Ishonchli, litsenziyalangan platformalarni toping.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050706;--panel:#0b100d;--line:#17211b;--ink:#eaf3ee;--mute:#8fa399;--g:#2bff88;--g2:#12c964;--gd:#0a3d22;--fd:'Sora','Manrope',system-ui,sans-serif;--fb:'Manrope',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--r:20px;color-scheme:dark}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.65 var(--fb);overflow-x:hidden}
+</style>
+</head>
+<body>
+<style>
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--g);outline-offset:3px;border-radius:8px}
+.wrap{width:min(1160px,100% - 32px);margin-inline:auto}
+section{scroll-margin-top:84px}
+.bg-glow{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(900px 500px at 78% -5%,rgba(43,255,136,.14),transparent 60%),radial-gradient(700px 500px at 0% 40%,rgba(18,201,100,.08),transparent 60%),var(--bg)}
+.bg-grid{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.35;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse at 50% 0,#000 10%,transparent 70%);mask-image:radial-gradient(ellipse at 50% 0,#000 10%,transparent 70%)}
+</style>
+
+<style>
+.hdr{position:sticky;top:0;z-index:50;background:rgba(5,7,6,.72);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font:800 21px var(--fd);letter-spacing:.06em}
+.logo svg{width:34px;height:34px;transition:transform .5s}
+.logo:hover svg{transform:rotate(90deg)}
+.logo b{color:var(--g)}
+.nav{display:flex;align-items:center;gap:6px}
+.nav a{padding:9px 16px;border-radius:999px;font-weight:600;font-size:15px;color:var(--mute);transition:color .2s,background .2s}
+.nav a:hover,.nav a.on{color:var(--ink);background:rgba(43,255,136,.08)}
+.nav a.cta{color:#03140a;background:var(--g);margin-left:6px}
+.nav a.cta:hover{background:#6dffaa;box-shadow:0 0 28px rgba(43,255,136,.4)}
+.burger{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.burger span{display:block;width:18px;height:2px;background:currentColor;margin:4px auto;border-radius:2px;transition:transform .25s,opacity .25s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+@media(max-width:760px){.burger{display:block}.nav{position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;padding:12px 16px 18px;background:rgba(5,7,6,.97);border-bottom:1px solid var(--line);display:none}.nav.open{display:flex}.nav a{padding:14px 16px}.nav a.cta{margin:6px 0 0;text-align:center}}
+</style>
+<header class="hdr">
+ <div class="wrap">
+  <a class="logo" href="#bosh" aria-label="XAMIDEX bosh sahifa">
+   <svg viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6dffaa"/><stop offset="1" stop-color="#0fb85a"/></linearGradient></defs><rect x="2" y="2" width="36" height="36" rx="11" fill="#0a1510" stroke="url(#lg)" stroke-width="2"/><path d="M12 12l16 16M28 12L12 28" stroke="url(#lg)" stroke-width="4.5" stroke-linecap="round"/></svg>
+   <span>XAMI<b>DEX</b></span>
+  </a>
+  <button class="burger" id="burger" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+  <nav class="nav" id="nav" aria-label="Asosiy menyu">
+   <a href="#bosh" class="on">Bosh sahifa</a>
+   <a href="#usdt">USDT haqida</a>
+   <a href="#aloqa">Aloqa</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<style>
+.hero{padding:84px 0 56px;position:relative}
+.pill{display:inline-flex;align-items:center;gap:9px;padding:7px 14px;border:1px solid rgba(43,255,136,.3);border-radius:999px;background:rgba(43,255,136,.06);color:var(--g);font-weight:600;font-size:13.5px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--g);box-shadow:0 0 0 0 rgba(43,255,136,.7);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(43,255,136,0)}100%{box-shadow:0 0 0 0 rgba(43,255,136,0)}}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+h1{font:800 clamp(34px,6.4vw,72px)/1.05 var(--fd);letter-spacing:-.02em;margin:22px 0 20px;text-wrap:balance;animation:rise .8s both}
+h1 em{font-style:normal;background:linear-gradient(95deg,#6dffaa,#12c964 60%,#2bff88);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{max-width:560px;color:var(--mute);font-size:clamp(17px,2.2vw,20px);animation:rise .8s .12s both}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px;animation:rise .8s .24s both}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 24px;border-radius:14px;font:700 15.5px var(--fb);border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer;transition:transform .2s,box-shadow .25s,background .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);border-color:rgba(43,255,136,.5)}
+.btn.pri{background:linear-gradient(135deg,#2bff88,#12c964);color:#03140a;border-color:transparent}
+.btn.pri:hover{box-shadow:0 10px 36px rgba(43,255,136,.35)}
+.btn svg{width:18px;height:18px;flex:none}
+.coin-wrap{display:grid;place-items:center;position:relative;min-height:300px}
+.coin-wrap::before{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(43,255,136,.28),transparent 68%);filter:blur(14px);animation:breathe 5s ease-in-out infinite}
+@keyframes breathe{50%{transform:scale(1.15);opacity:.7}}
+.coin{width:min(250px,70vw);aspect-ratio:1;animation:float 6s ease-in-out infinite;filter:drop-shadow(0 24px 44px rgba(43,255,136,.25))}
+@keyframes float{50%{transform:translateY(-16px) rotate(3deg)}}
+.chip{position:absolute;padding:8px 14px;border-radius:12px;background:rgba(11,16,13,.9);border:1px solid var(--line);font-weight:600;font-size:13px;color:var(--mute);backdrop-filter:blur(6px)}
+.chip b{color:var(--g)}
+.c1{top:14%;left:0;animation:float 7s -2s ease-in-out infinite}
+.c2{bottom:12%;right:0;animation:float 8s -4s ease-in-out infinite}
+@media(max-width:860px){.hero{padding-top:48px}.hero-grid{grid-template-columns:1fr}.coin-wrap{min-height:240px;order:-1}.c1{left:2%}.c2{right:2%}}
+</style>
+<section id="bosh" class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <span class="pill"><i></i>Axborot platformasi</span>
+   <h1>USDT DUNYOSIGA <em>XUSH KELIBSIZ</em></h1>
+   <p class="sub">Raqamli aktivlar haqida ma’lumot va ishonchli platformalarni toping.</p>
+   <div class="hero-cta">
+    <a class="btn pri" href="#yonalish">Boshlash
+     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="btn" href="#usdt">USDT haqida o‘qish</a>
+   </div>
+  </div>
+  <div class="coin-wrap" aria-hidden="true">
+   <svg class="coin" viewBox="0 0 200 200">
+    <defs>
+     <linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6dffaa"/><stop offset=".55" stop-color="#12c964"/><stop offset="1" stop-color="#0a6b38"/></linearGradient>
+     <linearGradient id="cg2" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#06120b"/><stop offset="1" stop-color="#0d2a19"/></linearGradient>
+    </defs>
+    <circle cx="100" cy="100" r="96" fill="url(#cg)"/>
+    <circle cx="100" cy="100" r="80" fill="url(#cg2)" stroke="#2bff88" stroke-opacity=".5" stroke-width="2"/>
+    <circle cx="100" cy="100" r="68" fill="none" stroke="#2bff88" stroke-opacity=".18" stroke-dasharray="3 7" stroke-width="2"/>
+    <text x="100" y="118" text-anchor="middle" font-family="Sora,Manrope,sans-serif" font-weight="800" font-size="52" fill="#2bff88">$</text>
+    <text x="100" y="146" text-anchor="middle" font-family="Sora,Manrope,sans-serif" font-weight="700" font-size="20" letter-spacing="4" fill="#eaf3ee">USDT</text>
+    <path d="M52 62a64 64 0 0 1 60-24" stroke="#fff" stroke-opacity=".25" stroke-width="5" stroke-linecap="round" fill="none"/>
+   </svg>
+   <span class="chip c1">Faqat <b>ma’lumot</b></span>
+   <span class="chip c2">To‘lov <b>qabul qilinmaydi</b></span>
+  </div>
+ </div>
+</section>
+
+<style>
+.trust{padding:0 0 30px}
+.trust ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.trust li{display:flex;gap:12px;align-items:center;padding:14px 18px;border:1px solid var(--line);border-radius:16px;background:rgba(11,16,13,.6);color:var(--mute);font-weight:600;font-size:14.5px}
+.trust li svg{width:22px;height:22px;flex:none;color:var(--g)}
+@media(max-width:760px){.trust ul{grid-template-columns:1fr}}
+</style>
+<section class="trust" aria-label="Sayt tamoyillari">
+ <div class="wrap"><ul>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Buyurtma qabul qilinmaydi</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 11h18M15 15h3"/></svg>To‘lov va karta so‘ralmaydi</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg>Hamyon manzili berilmaydi</li>
+ </ul></div>
+</section>
+
+<style>
+.sec{padding:64px 0}
+.kick{color:var(--g);font:700 13px var(--fb);letter-spacing:.14em;text-transform:uppercase}
+h2{font:800 clamp(28px,4.4vw,46px)/1.12 var(--fd);letter-spacing:-.015em;margin:10px 0 14px;text-wrap:balance}
+.lead{color:var(--mute);max-width:640px;font-size:17.5px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:38px}
+.card{position:relative;padding:32px;border-radius:var(--r);background:linear-gradient(180deg,#0d140f,#080c09);border:1px solid var(--line);overflow:hidden;transition:transform .35s,border-color .35s,box-shadow .35s}
+.card::before{content:"";position:absolute;inset:-1px;border-radius:inherit;background:radial-gradient(420px 220px at var(--mx,80%) var(--my,0%),rgba(43,255,136,.18),transparent 60%);opacity:0;transition:opacity .35s;pointer-events:none}
+.card:hover{transform:translateY(-6px);border-color:rgba(43,255,136,.45);box-shadow:0 24px 60px -24px rgba(43,255,136,.3)}
+.card:hover::before{opacity:1}
+.card>*{position:relative}
+.tag{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;font-weight:700;font-size:12.5px;letter-spacing:.06em;background:rgba(43,255,136,.1);color:var(--g)}
+.card.sell .tag{background:rgba(234,243,238,.08);color:var(--ink)}
+.card h3{font:800 clamp(26px,3.4vw,34px)/1.1 var(--fd);margin:18px 0 10px;letter-spacing:-.01em}
+.card>p{color:var(--mute)}
+.steps{list-style:none;padding:0;margin:24px 0;display:grid;gap:14px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:34px 1fr;gap:14px;align-items:start;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:10px;border:1px solid rgba(43,255,136,.35);color:var(--g);font:700 14px var(--fd);background:rgba(43,255,136,.06)}
+.steps b{display:block;font-weight:700}
+.steps span{color:var(--mute);font-size:15px}
+.note{margin-top:20px;font-size:13.5px;color:var(--mute);padding-top:16px;border-top:1px dashed var(--line)}
+@media(max-width:860px){.cards{grid-template-columns:1fr}.card{padding:24px}}
+</style>
+<section id="yonalish" class="sec">
+ <div class="wrap">
+  <span class="kick">Yo‘nalishlar</span>
+  <h2>USDT ni qanday sotib olish va sotish mumkin?</h2>
+  <p class="lead">Quyida jarayon qisqacha tushuntirilgan. XAMIDEX buyurtma qabul qilmaydi: amalni faqat qonuniy ruxsatnomali xizmat ko‘rsatuvchi platformada bajarasiz.</p>
+  <div class="cards">
+   <article class="card buy">
+    <span class="tag">KIRISH</span>
+    <h3>USDT SOTIB OLISH</h3>
+    <p>So‘mni USDT ga almashtirishdan oldin bilishingiz kerak bo‘lgan asosiy bosqichlar.</p>
+    <ol class="steps">
+     <li><div><b>Provayderni tanlang</b><span>Faoliyati litsenziyalangan xizmat ko‘rsatuvchini rasmiy reyestrdan toping.</span></div></li>
+     <li><div><b>Hisob va tasdiqlash</b><span>Provayder shaxsingizni tasdiqlashni (KYC) so‘rashi mumkin. Ma’lumotni faqat uning rasmiy ilovasida kiriting.</span></div></li>
+     <li><div><b>Tarmoqni tekshiring</b><span>Hamyoningiz qaysi tarmoqni (masalan TRC-20 yoki ERC-20) qo‘llashini oldindan aniqlang.</span></div></li>
+     <li><div><b>Kichik summadan boshlang</b><span>Kursni, komissiyani va jarayonni avval kichik miqdorda sinab ko‘ring.</span></div></li>
+    </ol>
+    <a class="btn pri" href="https://napp.uz/en/pages/erlsp" target="_blank" rel="noopener noreferrer">Litsenziyalangan provayderlar reyestri
+     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+    <p class="note">Rasmiy manba: NAPP (Istiqbolli loyihalar milliy agentligi) elektron reyestri.</p>
+   </article>
+   <article class="card sell">
+    <span class="tag">CHIQISH</span>
+    <h3>USDT SOTISH</h3>
+    <p>USDT ni so‘mga aylantirishda e’tibor beriladigan asosiy bosqichlar.</p>
+    <ol class="steps">
+     <li><div><b>Ruxsatnomani tekshiring</b><span>Sotishdan oldin provayderning litsenziyasi amal qilayotganini reyestrdan ko‘ring.</span></div></li>
+     <li><div><b>Shartlarni solishtiring</b><span>Kurs, komissiya va pulni qabul qilish usulini bir nechta litsenziyali provayderda taqqoslang.</span></div></li>
+     <li><div><b>Manzilni ikki marta tekshiring</b><span>Yuborish manzili va tarmog‘ini faqat provayderning rasmiy ilovasidan oling. Xato tarmoq mablag‘ni yo‘qotishi mumkin.</span></div></li>
+     <li><div><b>Hujjatlarni saqlang</b><span>Amal identifikatori va tasdiqlovchi ma’lumotlarni o‘zingizda saqlab qo‘ying.</span></div></li>
+    </ol>
+    <a class="btn" href="https://napp.uz/en/pages/erlsp" target="_blank" rel="noopener noreferrer">Litsenziyalangan provayderlar reyestri
+     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+    <p class="note">XAMIDEX hech qanday pul yoki kripto aktivni qabul qilmaydi va uzatmaydi.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<style>
+.about{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:36px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fact{padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--panel);transition:border-color .3s,transform .3s}
+.fact:hover{border-color:rgba(43,255,136,.4);transform:translateY(-3px)}
+.fact strong{display:block;font:800 26px var(--fd);color:var(--g);margin-bottom:4px}
+.fact span{color:var(--mute);font-size:14.5px}
+.faq{display:grid;gap:10px;align-content:start}
+details{border:1px solid var(--line);border-radius:16px;background:var(--panel);transition:border-color .25s}
+details[open]{border-color:rgba(43,255,136,.4)}
+summary{cursor:pointer;list-style:none;padding:18px 20px;font-weight:700;display:flex;justify-content:space-between;gap:14px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--g);font:700 22px/1 var(--fd);transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 20px 18px;color:var(--mute);font-size:15.5px}
+.warn{margin-top:22px;padding:18px 22px;border-radius:16px;border:1px solid rgba(255,196,64,.35);background:rgba(255,196,64,.06);color:#f3dfae;font-size:15px}
+.warn b{color:#ffd166}
+@media(max-width:860px){.about{grid-template-columns:1fr}}
+@media(max-width:420px){.facts{grid-template-columns:1fr}}
+</style>
+<section id="usdt" class="sec">
+ <div class="wrap">
+  <span class="kick">USDT haqida</span>
+  <h2>USDT nima?</h2>
+  <p class="lead">USDT (Tether) stablkoin turiga kiradi: uning qiymati AQSh dollariga yaqin saqlanishi ko‘zda tutilgan raqamli aktiv. Shu sababli u boshqa kriptovalyutalarga qaraganda kamroq tebranadi, lekin xatarsiz emas.</p>
+  <div class="about">
+   <div class="facts">
+    <div class="fact"><strong>~1 USD</strong><span>Qiymat dollarga bog‘lanishi ko‘zda tutiladi</span></div>
+    <div class="fact"><strong>24/7</strong><span>Blokcheyn tarmoqlari tunu kun ishlaydi</span></div>
+    <div class="fact"><strong>Ko‘p tarmoq</strong><span>TRC-20, ERC-20 va boshqa tarmoqlarda mavjud</span></div>
+    <div class="fact"><strong>Xatar bor</strong><span>Emitent, tartibga solish va texnik xatarlar mavjud</span></div>
+   </div>
+   <div class="faq">
+    <details open><summary>Nega tarmoq turini tekshirish muhim?</summary><p>USDT bir nechta blokcheynda mavjud. Mablag‘ni boshqa tarmoqqa yuborsangiz, u qaytmasligi mumkin. Tarmoqni har doim yuboruvchi va qabul qiluvchi tomonda solishtiring.</p></details>
+    <details><summary>Litsenziyali provayderni qanday aniqlayman?</summary><p>O‘zbekistonda kripto aktivlar bilan operatsiyalar NAPP litsenziyasi bor mahalliy xizmat ko‘rsatuvchilar orqali bajarilishi talab qilinadi. Holat o‘zgarib turadi, shuning uchun har safar rasmiy reyestrni tekshiring.</p></details>
+    <details><summary>XAMIDEX birjami?</summary><p>Yo‘q. XAMIDEX mustaqil birja, almashtirish punkti yoki hamyon emas. Bu faqat ma’lumot beruvchi sayt. Biz buyurtma, to‘lov yoki mablag‘ qabul qilmaymiz.</p></details>
+    <details><summary>Maxfiy so‘zlarni kimgadir bersam bo‘ladimi?</summary><p>Yo‘q. Hamyonning seed iborasi, parol va tasdiqlash kodlarini hech kimga, shu jumladan o‘zini “yordamchi” deb tanishtirganlarga ham bermang.</p></details>
+   </div>
+  </div>
+  <p class="warn"><b>Ogohlantirish:</b> kripto aktivlar narxi o‘zgarishi mumkin va mablag‘ yo‘qotish xavfi bor. Bu sayt moliyaviy maslahat bermaydi. Qaror qabul qilishdan oldin o‘zingiz tekshiring.</p>
+ </div>
+</section>
+
+<style>
+.contact{padding:64px 0 88px}
+.cbox{position:relative;overflow:hidden;padding:clamp(28px,5vw,56px);border-radius:28px;border:1px solid rgba(43,255,136,.25);background:radial-gradient(600px 300px at 85% 0,rgba(43,255,136,.14),transparent 60%),linear-gradient(180deg,#0c130e,#070a08)}
+.cbtns{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px}
+.sbtn{display:flex;align-items:center;gap:16px;padding:20px 22px;border-radius:18px;border:1px solid var(--line);background:rgba(5,7,6,.7);transition:transform .25s,border-color .25s,box-shadow .3s}
+.sbtn:hover{transform:translateY(-4px)}
+.sbtn .ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;flex:none;color:#fff}
+.sbtn .ic svg{width:26px;height:26px}
+.sbtn small{display:block;color:var(--mute);font-size:13px}
+.sbtn strong{font:700 19px var(--fd)}
+.sbtn .go{margin-left:auto;color:var(--g);transition:transform .25s}
+.sbtn:hover .go{transform:translate(3px,-3px)}
+.tg .ic{background:linear-gradient(135deg,#2aabee,#1c7fc4)}
+.ig .ic{background:linear-gradient(45deg,#f9a03f,#e1306c 50%,#7b3fe4)}
+.tg:hover{border-color:#2aabee;box-shadow:0 14px 40px -16px rgba(42,171,238,.6)}
+.ig:hover{border-color:#e1306c;box-shadow:0 14px 40px -16px rgba(225,48,108,.6)}
+@media(max-width:700px){.cbtns{grid-template-columns:1fr}}
+</style>
+<section id="aloqa" class="contact">
+ <div class="wrap"><div class="cbox">
+  <span class="kick">Aloqa</span>
+  <h2>Savolingiz bormi? Yozing</h2>
+  <p class="lead">Sayt bo‘yicha savol va takliflar uchun quyidagi sahifalarimiz orqali bog‘laning.</p>
+  <div class="cbtns">
+   <a class="sbtn tg" href="https://t.me/xx782" target="_blank" rel="noopener noreferrer">
+    <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 4.3L2.9 11.5c-1.3.5-1.3 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.1.9.8.9.5 0 .8-.2 1.1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.8c.3-1.3-.5-1.9-1.5-1.4zM8.4 13.6l9.9-6.2c.5-.3.9-.1.5.2l-8.1 7.3-.3 3.4z"/></svg></span>
+    <span><small>Telegram</small><strong>@xx782</strong></span>
+    <svg class="go" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+   </a>
+   <a class="sbtn ig" href="https://www.instagram.com/xamidov.798" target="_blank" rel="noopener noreferrer">
+    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor"/></svg></span>
+    <span><small>Instagram</small><strong>@xamidov.798</strong></span>
+    <svg class="go" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+   </a>
+  </div>
+ </div></div>
+</section>
+</main>
+
+<style>
+.ftr{border-top:1px solid var(--line);padding:34px 0 40px;background:#040605}
+.ftr .wrap{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center;justify-content:space-between}
+.ftr nav{display:flex;flex-wrap:wrap;gap:8px 24px}
+.ftr button{background:none;border:0;color:var(--mute);font:600 14.5px var(--fb);cursor:pointer;padding:6px 0;transition:color .2s}
+.ftr button:hover{color:var(--g)}
+.ftr small{flex-basis:100%;color:#5f7268;font-size:13px;line-height:1.6}
+dialog{width:min(640px,100% - 32px);max-height:84vh;padding:0;border:1px solid rgba(43,255,136,.3);border-radius:22px;background:#0a0f0c;color:var(--ink);overflow:auto}
+dialog::backdrop{background:rgba(0,0,0,.72);backdrop-filter:blur(4px)}
+dialog .in{padding:30px}
+dialog h3{font:800 26px var(--fd);margin-bottom:14px}
+dialog h4{font:700 16px var(--fb);margin:18px 0 4px;color:var(--g)}
+dialog p{color:var(--mute);font-size:15.5px}
+dialog .x{margin-top:24px}
+</style>
+<footer class="ftr">
+ <div class="wrap">
+  <a class="logo" href="#bosh" aria-label="XAMIDEX">
+   <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="11" fill="#0a1510" stroke="url(#lg)" stroke-width="2"/><path d="M12 12l16 16M28 12L12 28" stroke="url(#lg)" stroke-width="4.5" stroke-linecap="round"/></svg>
+   <span>XAMI<b>DEX</b></span>
+  </a>
+  <nav aria-label="Huquqiy havolalar">
+   <button type="button" data-dlg="d-priv">Maxfiylik siyosati</button>
+   <button type="button" data-dlg="d-terms">Foydalanish shartlari</button>
+  </nav>
+  <small>© <span id="yil">2026</span> XAMIDEX. Axborot sayti. Birja, almashtirish punkti yoki moliyaviy maslahatchi emas. Litsenziya egasi ekanligimiz da’vo qilinmaydi.</small>
+ </div>
+</footer>
+
+<dialog id="d-priv" aria-labelledby="t-priv"><div class="in">
+ <h3 id="t-priv">Maxfiylik siyosati</h3>
+ <p>XAMIDEX saytida ro‘yxatdan o‘tish, to‘lov yoki buyurtma shakllari mavjud emas. Biz shaxsiy ma’lumotlaringizni so‘ramaymiz va saqlamaymiz.</p>
+ <h4>Tashqi havolalar</h4>
+ <p>Telegram, Instagram va NAPP reyestriga havolalar boshqa saytlarga olib boradi. Ularning maxfiylik qoidalari o‘zlariga tegishli.</p>
+ <h4>Siz bilan yozishmalar</h4>
+ <p>Telegram yoki Instagram orqali yozsangiz, xabaringiz o‘sha platforma qoidalari asosida saqlanadi. Bunday yozishmada parol, seed ibora yoki karta ma’lumotini yubormang.</p>
+ <button type="button" class="btn x" data-close>Yopish</button>
+</div></dialog>
+<dialog id="d-terms" aria-labelledby="t-terms"><div class="in">
+ <h3 id="t-terms">Foydalanish shartlari</h3>
+ <p>XAMIDEX faqat ma’lumot berish uchun mo‘ljallangan. Sayt mustaqil kriptovalyuta birjasi emas va moliyaviy, huquqiy yoki soliq maslahati bermaydi.</p>
+ <h4>Mas’uliyat</h4>
+ <p>Raqamli aktivlar narxi o‘zgaradi va yo‘qotish xavfi mavjud. Har qanday amalni bajarishdan oldin ma’lumotni rasmiy manbalardan tekshirish va qaror uchun o‘zingiz javob berish kerak.</p>
+ <h4>Provayderlar</h4>
+ <p>Saytdagi ma’lumot tavsiya emas. Xizmat ko‘rsatuvchining litsenziyasini har safar NAPP rasmiy reyestrida tekshiring.</p>
+ <h4>O‘zgarishlar</h4>
+ <p>Matnlar va havolalar oldindan ogohlantirmasdan yangilanishi mumkin.</p>
+ <button type="button" class="btn x" data-close>Yopish</button>
+</div></dialog>
+
+<div class="bg-glow"></div><div class="bg-grid"></div>
+
+<script>
+(function(){
+ var b=document.getElementById('burger'),n=document.getElementById('nav');
+ b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+ n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false')}});
+ document.querySelectorAll('.card').forEach(function(c){
+  c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')});
+ });
+ document.querySelectorAll('[data-dlg]').forEach(function(x){
+  x.addEventListener('click',function(){var d=document.getElementById(x.dataset.dlg);if(d.showModal)d.showModal();else d.setAttribute('open','')});
+ });
+ document.querySelectorAll('dialog').forEach(function(d){
+  d.addEventListener('click',function(e){if(e.target===d||e.target.hasAttribute('data-close'))d.close()});
+ });
+ var links=[].slice.call(document.querySelectorAll('.nav a:not(.cta)')),ids=['bosh','usdt','aloqa'];
+ if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});
+  ids.forEach(function(i){var el=document.getElementById(i);if(el)io.observe(el)});
+ }
+ document.getElementById('yil').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
